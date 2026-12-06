@@ -63,20 +63,20 @@
     "@apiary-ui/core": "workspace:^"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.10",
-    "@lucide/astro": "^1.31.0",
+    "@astrojs/check": "^0.9.12",
+    "@lucide/astro": "^1.88.0",
     "@nik3iw/eslint-config": "catalog:",
     "@nik3iw/tsconfig": "catalog:",
-    "@tailwindcss/vite": "^4.3.3",
+    "@tailwindcss/vite": "^4.3.5",
     "@types/node": "catalog:",
-    "astro": "^7.2.2",
+    "astro": "^7.4.14",
     "eslint": "catalog:",
-    "eslint-plugin-astro": "^3.1.0",
+    "eslint-plugin-astro": "^3.2.3",
     "jiti": "^2.7.0",
-    "tailwind-variants": "^3.3.1",
-    "tailwindcss": "^4.3.3",
+    "tailwind-variants": "^4.1.0",
+    "tailwindcss": "^4.3.5",
     "typescript": "catalog:",
-    "typescript-eslint": "^8.67.0",
-    "vite-plugin-dts": "^5.0.3"
+    "typescript-eslint": "^8.74.0",
+    "vite-plugin-dts": "^5.1.2"
   }
 }

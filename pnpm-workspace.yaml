@@ -6,15 +6,13 @@ allowBuilds:
   "@parcel/watcher": true # @tailwindcss/cli
   esbuild: true
   lightningcss-cli: true
-  unrs-resolver: true
-  vue-demi: true
 
 catalogs:
   default:
-    "@nik3iw/eslint-config": "^1.2.2"
-    "@nik3iw/tsconfig": "^1.1.2"
-    "@types/node": "^26.2.0"
-    "eslint": "^10.8.1"
+    "@nik3iw/eslint-config": ^1.7.1
+    "@nik3iw/tsconfig": ^1.2.0
+    "@types/node": ^26.6.11
+    "eslint": ^10.16.0
     "typescript": "~6.0.3"
 
 minimumReleaseAgeExclude:
